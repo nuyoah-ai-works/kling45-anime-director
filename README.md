@@ -2,7 +2,7 @@
 
 面向 **可灵 4.5 Preview（Kling 4.5 Preview / `kling-4.5-preview-cn`）** 的 3–45 秒二维与 2.5D 动漫导演提示词 Agent Skill。从导演观看位置、动作原画间距、跨媒介二维特效与声画时差出发，把一句话想法、分镜大纲或首尾帧素材编译为可直接投递的高规格中文动漫视频提示词。
 
-> **第三方独立创作与非商用声明**：本项目由南鸢（nuyoah）基于实测工作流独立创作与维护，属于**第三方独立创作 Skill**（与可灵 Kling AI、Midjourney 及任何动画工作室无官方隶属或背书关系）。本仓库**仅供个人学习与非商业私用，严禁未经书面授权的商业使用或二次打包售卖**，详见下方[使用许可与商业授权](#使用许可与商业授权)及 [SOURCE.md](SOURCE.md)。
+> **第三方独立创作与开源声明**：本项目由南鸢（nuyoah）基于实测工作流独立创作与维护，属于**第三方独立创作 Skill**（与可灵 Kling AI、Midjourney 及任何动画工作室无官方隶属或背书关系）。本仓库采用 [MIT 许可证](LICENSE) 发布，允许个人及商业使用、修改和再分发，详见下方[使用许可](#使用许可)及 [SOURCE.md](SOURCE.md)。
 
 ## 核心特性
 
@@ -73,18 +73,16 @@ git clone https://github.com/nuyoah-ai-works/kling45-anime-director.git ~/.agent
 PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s tests -v
 ```
 
-## 使用许可与商业授权
+## 使用许可
 
-本仓库采用 **[个人学习与非商业使用许可证（Personal & Non-Commercial Use License）](LICENSE)** 发布（非 MIT / Apache-2.0 许可）：
+本仓库采用 **[MIT License](LICENSE)** 发布。个人与商业使用均免费，无需另行申请授权；允许复制、修改、发布、再分发、转授权及出售本仓库内容，但须在软件的副本或实质性部分中保留版权声明与 MIT 许可声明。
 
-- **个人私用免费**：允许个人学习、研究及个人非商业创作工作流免费安装、使用与本地修改。
-- **严禁未授权商用**：未经作者事先书面授权，**禁止任何形式的商业使用与变现分发**（包括但不限于：打包售卖、纳入付费课程/训练营/付费社群、集成至商业 SaaS 或付费 Agent 平台、用于企业/工作室内部生产工具链或客户商单交付、去署名二次分发等）。
-- **第三方声明**：详见 [SOURCE.md](SOURCE.md)。
+MIT 许可仅覆盖本仓库作者有权授权的内容，不包含第三方素材、商标或外部模型服务的授权。详见 [SOURCE.md](SOURCE.md)。
 
-### 商业授权与联系方式
+### 交流与合作
 
-如需商业授权、企业/团队内部接入、课程引用或商务合作，请联系作者 **南鸢（nuyoah）** 获取书面授权：
+欢迎交流使用经验、贡献改进与洽谈合作：
 
-- **微信（WeChat）**：`C01nuyoah`（添加请备注：`商业授权 - kling45-anime-director`）
-- **商务邮箱**：`nuyoah5521@gmail.com`（邮件标题请注明：`商业授权 - kling45-anime-director`）
+- **微信（WeChat）**：`C01nuyoah`
+- **商务邮箱**：`nuyoah5521@gmail.com`
 - **X (Twitter)**：[@nanyuan0412](https://x.com/nanyuan0412)
