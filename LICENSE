@@ -1,47 +1,21 @@
-Personal & Non-Commercial Use License
-个人学习与非商业使用许可证
+MIT License
 
-Copyright (c) 2026 nuyoah (南鸢). All rights reserved.
+Copyright (c) 2026 nuyoah (南鸢)
 
-一、中文条款（以中文为准）
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-本仓库（kling45-anime-director）采用「源码公开 · 仅限个人非商业使用」方式发布，并非开源促进会（OSI）定义的开放商业开源许可（非 MIT / Apache-2.0）。
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-在遵守以下全部条件的前提下，授予您免费查看、下载、安装、学习及在个人非商业创作中使用与本地修改本仓库的权利：
-
-1. 仅限个人私用，严禁未经授权的商业使用
-   未经版权持有人（南鸢 / nuyoah）事先书面授权，您不得将本仓库的全部、部分或衍生作品用于任何商业或营利性目的，包括但不限于：
-   - 直接或间接出售、出租、转授权、拆卖模板或提供付费访问；
-   - 纳入付费课程、训练营、付费社群、知识付费专栏、提示词商城或付费资料包；
-   - 集成至商业产品、SaaS 平台、付费 Agent 服务、企业/工作室内部生产工具链；
-   - 用于客户商单交付、广告代理、商业影视/游戏外包或其他直接/间接创收业务。
-
-2. 禁止打包二次分发
-   您可以为个人学习目的 Fork 或在本地修改，但未经事先书面授权，不得将本仓库或其改写版重新打包、镜像或发布为公开的 Skill 合集、插件市场条目或引流产品。
-
-3. 保留署名与声明
-   任何允许范围内的个人副本或摘录，必须完整保留本许可证（LICENSE）及创作声明文件（SOURCE.md），不得抹除作者署名。
-
-4. 商业授权联系方式
-   如需商业使用、团队/企业内部部署、教学引用或其他商务合作，请事先联系作者取得书面授权（仅发送咨询消息不构成授权，须以收到明确书面授权为准）：
-   - 微信（WeChat）：C01nuyoah（添加请备注：商业授权 - kling45-anime-director）
-   - 商务邮箱：nuyoah5521@gmail.com（邮件标题请注明：商业授权 - kling45-anime-director）
-   - X (Twitter)：https://x.com/nanyuan0412 (@nanyuan0412)
-
-5. 免责声明
-   本仓库按“原样（AS IS）”提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定用途适用性、生成结果稳定性及不侵权担保）。在任何情况下，作者均不对因使用本仓库而产生的任何索赔、损失或其他责任承担责任。
-
-----------------------------------------------------------------------
-
-II. English Summary (For Reference)
-
-This repository is source-available strictly for personal learning, research, and personal non-commercial creative workflows.
-
-1. No Commercial Use: You may NOT sell, sublicense, include in paid courses/communities, integrate into commercial products/SaaS/agency workflows, use for client deliverables, or use for any revenue-generating or business-operational purpose without prior written permission from the copyright holder (nuyoah / 南鸢).
-2. No Public Redistribution: You may not repackage, mirror, or redistribute this repository or derivative works as a public skill collection, marketplace listing, or commercial toolkit without prior written permission.
-3. Attribution: Permitted personal copies must retain this LICENSE and SOURCE.md.
-4. Commercial Licensing Contact:
-   - WeChat: C01nuyoah (Note: "Commercial License - kling45-anime-director")
-   - Email: nuyoah5521@gmail.com (Subject: "Commercial License - kling45-anime-director")
-   - X (Twitter): https://x.com/nanyuan0412 (@nanyuan0412)
-5. Disclaimer: PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
